@@ -1,4 +1,4 @@
-# Tengri Qaghan 片源服务器
+# Tengri Desk 片源服务器
 
 **公开脚手架 + 示例插件**
 
